@@ -1,1 +1,1 @@
-# Stock-Market-Prediction
+# NIFTY50-Statistical-Analysis-and-Risk-Modelling
